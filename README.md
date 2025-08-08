@@ -34,6 +34,9 @@ This repository contains the **model training code and datasets** for the TaxoCl
 | Ikan Mas                            | 728          |
 | **Total Combined Images:** **7998** |              |
 
+## 📂 Dataset
+[Roboflow - Animal Classification](https://universe.roboflow.com/keshinryan-workspaces/animal-classification-qqtm0/dataset/1)
+
 
 ## 📂 Project Structure
 
